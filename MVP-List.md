@@ -1,12 +1,12 @@
 # MVP list
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+SocialBook, a Facebook clone, is a social media application where the whole world comes together. The application allows users to follow other people, add friends, message and even get updates in their news feed regarding friends posts.
 
-1. New account creation, login, and guest/demo login
+## 1. New account creation, login, and guest/demo login
 
-2. A production README
+## 2. A production README
 
-3. Hosting on Heroku
+## 3. Hosting on Heroku
 
 4. Chirps
 
