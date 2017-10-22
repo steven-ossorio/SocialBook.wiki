@@ -1,2 +1,3 @@
 Wireframes
 
+[[/images/login.png]]
