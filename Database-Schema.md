@@ -1,13 +1,9 @@
 # Database Schema
 
-|comments|comes| 
-|:---:| :---:|
-|owner_id| something|
-
-
-|column name|data type|details|
-|:---:|
-|first_name|
+|**column name**|**data type**|**details**|
+|     :---:     |    :---:    |   :---:   |
+|      id       |   integer   | not null, primary key|
+|  first_name   |   string    |  not null |
 |last_name|
 |email|
 |dob|
