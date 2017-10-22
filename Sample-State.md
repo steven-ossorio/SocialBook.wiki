@@ -17,14 +17,6 @@
       }
     }
 
-    friend: {
-      1: {
-        id: 1,
-        userIdOne: 1,
-        userIdTwo: 54
-      }
-    }
-
     friendRequest: {
       1: {
         id: 1,
@@ -57,28 +49,7 @@
         ownerId: 245
       }
     }
-
-    photo: {
-      1: {
-        id: 1,
-        ownerId: 1,
-        caption: 'Climbing Mount Fuji',
-        image: 'src/link'
-        albumId: 1
-      }
-    }
-
-    album: {
-      1: {
-        id: 1,
-        ownerId: 3796,
-        name: 'Japan',
-        description: 'My adventures',
-        location: 'Japan, Tokyo'
-      }
-    }
-
-    like: {
+     like: {
       1: {
         id: 1,
         likerId: 375,
@@ -86,23 +57,14 @@
       }
     }
 
-    follow: {
-      1: {
-        id: 1,
-        followerId: 346,
-        followeeId: 212
-      }
+     ui: {
+      dropdowns: [],
+      modal: [messages, pictures, etc],
+      popUp: [chats]
+     }
+
+     errors: {
+      login: [invalid email/password]
+      signUp: [must fill out basic requirements]
      }
     }
-
-    ui: {
-     dropdowns: [],
-     modal: [messages, pictures, etc],
-     popUp: [chats]
-    }
-
-    errors: {
-     login: [invalid email/password]
-     signUp: [must fill out basic requirements]
-    }
-   }
