@@ -1,5 +1,10 @@
 # Database Schema
 
+|comments|comes| 
+|:---:| :---:|
+|owner_id| something|
+
+
 |column name|data type|details|
 |:---:|
 |first_name|
