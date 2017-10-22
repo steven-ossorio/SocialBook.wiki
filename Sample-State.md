@@ -8,31 +8,12 @@
         firstName: 'Mike',
         lastName: 'Milone',
         image: 'image info',
-        religion: 'Catholic',
         birthday: '1989-10-17',
         sex: 'Male',
-        homeTown: 'Brooklyn, NY',
-        relationshipStatus: 'Taken',
-        significantOtherId: 21,
-        political: 'None',
-        currentLocation: 'Manhatten, NY',
-        interests: 'watching movies',
-        activities: NULL,
-        music: 'Sekai no Owari',
-        tv: NULL,
-        books: NULL,
-        aboutMe: 'A boy trying to make it in a/A',
-        hs_info: 'Xaverian High School',
-        educationHistory: 'Went to Temple University',
-        workHistory: 'Worked at Google',
         onlinePresence: true,
         email: 'yamatailor345@hotmail.com',
-        password: '3343wsdGSsr53F',
+        password_digest: '3343wsdGSsr53F',
         session_token: '23Gdsds56577sdsGGEES36575dehdF',
-        family: 'Jane, Mike'
-      }
-      2: {
-       
       }
     }
 
