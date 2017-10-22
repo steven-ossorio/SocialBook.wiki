@@ -1,7 +1,7 @@
 Components
 
 * App
-** Nav
+* * Nav
 ** Friends
 ** FeedContainer
 *** TimeLineIndex
