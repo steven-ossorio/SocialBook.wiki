@@ -6,8 +6,8 @@
 
 # API Endpoints
 
-# users
+## users
 
-# session
+## session
 
 # Frontend Routes
