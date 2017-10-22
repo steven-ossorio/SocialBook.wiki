@@ -92,17 +92,17 @@
         followerId: 346,
         followeeId: 212
       }
+     }
+    }
+
+    ui: {
+     dropdowns: [],
+     modal: [messages, pictures, etc],
+     popUp: [chats]
+    }
+
+    errors: {
+     login: [invalid email/password]
+     signUp: [must fill out basic requirements]
     }
    }
-
-   ui: {
-    dropdowns: [],
-    modal: [messages, pictures, etc],
-    popUp: [chats]
-  }
-
-  errors: {
-    login: [invalid email/password]
-    signUp: [must fill out basic requirements]
-  }
-}
