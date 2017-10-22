@@ -10,8 +10,14 @@ SocialBook, a Facebook clone, is a social media application where the whole worl
 ## 3. Hosting on Heroku
 
 ## 4. Profiles
+* Upon signing up to the page, a user is given their own personal profile. On the user page they'll be able to upload/update their profile picture, background picture and other basic information about the individual. They are also able to post a comment on their page regarding what is on their mind which will in turn appear on friends newsfeed.
 
 ## 5. Friending
+Through the use of a table join table. A user will be able to:
+* add a user
+* delete a user
+* accepts a request from a user
+* cancel a request from a user
 
 ## 6. Comments/posting on each others’ walls
 
