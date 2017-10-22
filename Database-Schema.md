@@ -1,6 +1,6 @@
 # Database Schema
 
-#users
+# users
 
 |**column name**|**data type**|**details**|
 |     :---:     |    :---:    |   :---:   |
@@ -16,7 +16,7 @@
 |  created_at   |  datetime   |  not null |      
 |  update_at    |  datetime   |  not null |
 
-#posts
+# posts
 
 |**column name**|**data type**|**details**|
 |     :---:     |    :---:    |   :---:   |
@@ -26,7 +26,7 @@
 |  created_at   |  datetime   |  not null |      
 |  update_at    |  datetime   |  not null |
 
-#comments
+# comments
 
 |**column name**|**data type**|**details**|
 |     :---:     |    :---:    |   :---:   |
@@ -38,26 +38,23 @@
 |  created_at   |  datetime   |  not null |      
 |  update_at    |  datetime   |  not null |
 
-|comments| 
-|:---:| 
-|owner_id| 
-|post_id|
-|comment_id| 
-|text|
-|created_at|
-|updated_at|
+# friends
 
-|friends|
-|:---:|
-|friender_id|
-|friendee_id|
-|status|
-|created_at|
-|updates_at|
+|**column name**|**data type**|**details**|
+|     :---:     |    :---:    |   :---:   |
+|      id       |   integer   |  not null, primary key|
+|  friender_id  |   integer   |  not null, indexed |
+|  friendee_id  |   integer   |  not null, indexed |
+|    status     |   string    |  default: pending |
+|  created_at   |  datetime   |  not null |      
+|  update_at    |  datetime   |  not null |
 
-|likes|
-|:---:|
-|liker_id|
-|liked_id|
-|created_at|
-|updates_at|
+# likes
+
+|**column name**|**data type**|**details**|
+|     :---:     |    :---:    |   :---:   |
+|      id       |   integer   |  not null, primary key|
+|   liker_id    |   integer   |  not null, indexed |
+|   liked_id    |   integer   |  not null, indexed |
+|  created_at   |  datetime   |  not null |      
+|  update_at    |  datetime   |  not null |
