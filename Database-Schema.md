@@ -10,12 +10,18 @@ Database Schema
 |updated_at|
 
 
-|albums| |albums| 
-|:---:| |:---:| 
+|comments| 
+|:---:| 
 |owner_id| 
-|name| 
-|description|
-|location|
+|post_id| 
+|text|
 |created_at|
 |updated_at|
+
+|followers|
+|:---:|
+|follower_id|
+|followee_id|
+|created_at|
+|updates_at|
 
