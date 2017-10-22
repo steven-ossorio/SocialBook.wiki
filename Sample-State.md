@@ -32,13 +32,7 @@
         family: 'Jane, Mike'
       }
       2: {
-        Repeat
-        // NB
-        // Should I possibly have job info on a different table pointing
-        // to the user? or possibly have an array of ids for family?
-        // been thinking if possibly some info should be on there own table
-        // for example school information could be associated with a user
-        // but have multiple attributes such as school name, year, major etc.
+       
       }
     }
 
@@ -57,12 +51,7 @@
         userIdTo: 324
       }
     }
-    // NB
-    // Been thinking about this section regarding what we were told
-    // yesterday. Should I instead be placing our friends within an array
-    // under user? I thought a seperate table would be feaseble including for
-    // our following users info but it seems like the best route would be
-    // to put it in an array?
+
 
     comment: {
       1: {
