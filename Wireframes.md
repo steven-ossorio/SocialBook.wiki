@@ -15,3 +15,7 @@
 ## Another User Profile
 
 [[/images/other_user.png]]
+
+## User Profile About Section
+
+[[/images/user_about.png]]
