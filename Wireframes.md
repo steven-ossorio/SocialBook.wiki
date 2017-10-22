@@ -7,3 +7,11 @@
 ## Newsfeed
 
 [[/images/newsfeed.png]]
+
+## Personal Profile
+
+[[/images/user_profile.png]]
+
+## Another User Profile
+
+[[/images/other_user.png]]
