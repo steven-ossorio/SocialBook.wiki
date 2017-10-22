@@ -26,7 +26,7 @@
         educationHistory: 'Went to Temple University',
         workHistory: 'Worked at Google',
         onlinePresence: true,
-        email: 'yamatailor@hotmail.com',
+        email: 'yamatailor345@hotmail.com',
         password: '3343wsdGSsr53F',
         session_token: '23Gdsds56577sdsGGEES36575dehdF',
         family: 'Jane, Mike'
