@@ -19,3 +19,7 @@
 ## User Profile About Section
 
 [[/images/user_about.png]]
+
+## User Profile Friends Section
+
+[[/images/user_friends.png]]
