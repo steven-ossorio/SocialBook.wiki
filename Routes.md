@@ -7,12 +7,15 @@
 # API Endpoints
 
 ## users
-* GET /api/users - 
+* GET /api/users - returns user information for User Search bar
 * POST /api/users - sign up
 
 ## session
 * POST /api/session - log in
 * DELETE /api/session - log out
+
+## posts
+* GET /api/posts - 
 
 # Frontend Routes
 * / - signup/login (user is logged out)
