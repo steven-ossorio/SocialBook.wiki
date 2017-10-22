@@ -25,6 +25,7 @@
 |     text      |   string    |  not null |
 |  created_at   |  datetime   |  not null |      
 |  update_at    |  datetime   |  not null |
+* owner_id references users
 
 # comments
 
@@ -37,6 +38,7 @@
 |     text      |   string    |  not null |
 |  created_at   |  datetime   |  not null |      
 |  update_at    |  datetime   |  not null |
+* owner_id references users
 
 # friends
 
@@ -48,6 +50,8 @@
 |    status     |   string    |  default: pending |
 |  created_at   |  datetime   |  not null |      
 |  update_at    |  datetime   |  not null |
+* friender_id references users
+* friendee_id references users
 
 # likes
 
@@ -58,3 +62,5 @@
 |   liked_id    |   integer   |  not null, indexed |
 |  created_at   |  datetime   |  not null |      
 |  update_at    |  datetime   |  not null |
+* liker_id references users
+* liked_id references comments/posts
