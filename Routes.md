@@ -1,1 +1,5 @@
-Routes
+# Routes
+
+# HTML
+
+* GET / StaticPagesController#root
