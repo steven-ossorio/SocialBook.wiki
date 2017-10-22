@@ -6,4 +6,4 @@
 
 ## Newsfeed
 
-[[/images/news.feed.png]]
+[[/images/newsfeed.png]]
