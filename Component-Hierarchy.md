@@ -2,7 +2,7 @@ Components
 
 * App
 * * Nav
-** Friends
-** FeedContainer
-*** TimeLineIndex
-*** NewsFeedIndex
+* * Friends
+* * FeedContainer
+* * * TimeLineIndex
+* * * NewsFeedIndex
