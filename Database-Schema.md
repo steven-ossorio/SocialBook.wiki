@@ -1,6 +1,6 @@
 Database Schema
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| albums  | 
+| :---: | 
+| Content Cell  | 
+| Content Cell  | 
