@@ -1,25 +1,42 @@
 # Database Schema
 
+#users
+
 |**column name**|**data type**|**details**|
 |     :---:     |    :---:    |   :---:   |
-|      id       |   integer   | not null, primary key|
-|  first_name   |   string    |  not null |
-|last_name|
-|email|
-|dob|
-|sex|
-|avatar|
-|password_digest|
-|session_token|
-|created_at|
-|update_at|
+|      id       |   integer   |  not null, primary key|
+|  first_name   |   string    |  not null, indexed |
+|  last_name    |   string    |  not null, indexed |
+|    email      |   string    |  not null, indexed, unique |
+|     dob       |   string    |  not null |
+|     sex       |   string    |  not null |
+|    avatar     |   string    |           |
+|password_digest|   string    |  not null |
+| session_token |   string    |           |
+|  created_at   |  datetime   |  not null |      
+|  update_at    |  datetime   |  not null |
 
-|posts|
-|:---:|
-|owner_id|
-|text|
-|created_at|
-|updated_at|
+#posts
+
+|**column name**|**data type**|**details**|
+|     :---:     |    :---:    |   :---:   |
+|      id       |   integer   |  not null, primary key|
+|    owner_id   |   integer   |  not null, indexed |
+|     text      |   string    |  not null |
+|  created_at   |  datetime   |  not null |      
+|  update_at    |  datetime   |  not null |
+
+#comments
+
+|**column name**|**data type**|**details**|
+|     :---:     |    :---:    |   :---:   |
+|      id       |   integer   |  not null, primary key|
+|    owner_id   |   integer   |  not null, indexed |
+|    post_id    |   integer   |  not null, indexed |
+|  comment_id   |   integer   |  not null, indexed |
+|     text      |   string    |  not null |
+|  created_at   |  datetime   |  not null |      
+|  update_at    |  datetime   |  not null |
 
 |comments| 
 |:---:| 
