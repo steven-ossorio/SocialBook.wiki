@@ -10,8 +10,8 @@ Database Schema
 |updated_at|
 
 
-|albums| 
-|:---:| 
+|albums| |albums| 
+|:---:| |:---:| 
 |owner_id| 
 |name| 
 |description|
