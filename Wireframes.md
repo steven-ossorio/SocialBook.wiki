@@ -1,3 +1,3 @@
 Wireframes
 
-[[/images/login]]
+![](/images/login)
