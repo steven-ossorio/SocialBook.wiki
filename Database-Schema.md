@@ -1,6 +1,7 @@
 Database Schema
 
-| albums  | 
-| :---: | 
-| Content Cell  | 
-| Content Cell  | 
+|albums| 
+|:---:| 
+|owner_id| 
+|name| 
+|description|
