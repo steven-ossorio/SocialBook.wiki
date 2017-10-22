@@ -93,9 +93,9 @@
         followeeId: 212
       }
     }
-  }
+   }
 
-  ui: {
+   ui: {
     dropdowns: [],
     modal: [messages, pictures, etc],
     popUp: [chats]
