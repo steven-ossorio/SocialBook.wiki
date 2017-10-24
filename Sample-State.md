@@ -20,7 +20,7 @@
     }
   }
 
-  comment: {
+  comments: {
     1: {
       id: 1,
       postId: 45,
@@ -31,7 +31,7 @@
     }
   }
 
-  post: {
+  posts: {
     1: {
       id: 1,
       text: 'Going to Japan',
