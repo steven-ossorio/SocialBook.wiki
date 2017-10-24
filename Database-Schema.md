@@ -10,7 +10,6 @@
 |    email      |   string    |  not null, indexed, unique |
 |     dob       |   string    |  not null |
 |     sex       |   string    |  not null |
-|    avatar     |   string    |           |
 |password_digest|   string    |  not null |
 | session_token |   string    |           |
 |  created_at   |  datetime   |  not null |      
@@ -34,11 +33,13 @@
 |      id       |   integer   |  not null, primary key|
 |    owner_id   |   integer   |  not null, indexed |
 |    post_id    |   integer   |  not null, indexed |
-|  comment_id   |   integer   |  not null, indexed |
+|   parent_id   |   integer   |  not null, indexed |
 |     text      |   string    |  not null |
 |  created_at   |  datetime   |  not null |      
 |  update_at    |  datetime   |  not null |
 * owner_id references users
+* post_id references posts
+* parent_id references comments
 
 # friends
 
